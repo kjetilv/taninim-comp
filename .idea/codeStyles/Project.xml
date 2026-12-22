@@ -20,7 +20,6 @@
         </value>
       </option>
       <option name="ALIGN_TYPES_IN_MULTI_CATCH" value="false" />
-      <option name="ENABLE_JAVADOC_FORMATTING" value="false" />
     </JavaCodeStyleSettings>
     <ScalaCodeStyleSettings>
       <option name="MULTILINE_STRING_CLOSING_QUOTES_ON_NEW_LINE" value="true" />
